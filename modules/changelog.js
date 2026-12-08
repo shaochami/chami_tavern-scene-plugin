@@ -1,5 +1,11 @@
 export const changelogData = [
     {
+        version: "1.2.4(2)",
+        items: [
+            "屏蔽保真度调节，参考强度上限改为5",
+        ]
+    },
+    {
         version: "1.2.4(1)",
         items: [
             "增加nai-v5系列模型角色参考功能",
